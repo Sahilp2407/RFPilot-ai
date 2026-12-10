@@ -1,0 +1,15 @@
+{
+  "rfp_id": "RFP-02",
+  "rfp_title": "Vanguard Retail Group — Enterprise Lakehouse & GenAI Analytics RFP",
+  "sample_file": "rfp_02_data_ai_retail.docx",
+  "team_scope": "data_ai",
+  "max_confidentiality": "INTERNAL",
+  "expected_section_types": [
+    "executive_summary",
+    "technical_architecture",
+    "delivery_methodology",
+    "team_credentials"
+  ],
+  "expected_cited_docs": ["TN-WIN-002", "TN-CS-002", "TN-CAP-002"],
+  "expect_gaps": false
+}

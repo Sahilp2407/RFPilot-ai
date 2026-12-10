@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Environment & Secrets
+.env
+*.pem
+*.key
+
+# Runtime Data & Databases
+data/chroma_db/
+data/uploads/*
+!data/uploads/.gitkeep
+data/exports/*
+!data/exports/.gitkeep
+*.db
+*.db-wal
+*.db-shm
+*.sqlite3
+
+# Logs & Cache
+.pytest_cache/
+logs/
+*.log
+.DS_Store

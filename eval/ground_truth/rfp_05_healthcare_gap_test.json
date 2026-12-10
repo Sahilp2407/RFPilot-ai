@@ -1,0 +1,14 @@
+{
+  "rfp_id": "RFP-05",
+  "rfp_title": "SummitCare Health — Regulated Cloud & Clinical AI Portal RFP",
+  "sample_file": "rfp_05_healthcare_gap_test.pdf",
+  "team_scope": "cloud",
+  "max_confidentiality": "INTERNAL",
+  "expected_section_types": [
+    "executive_summary",
+    "security_compliance",
+    "pricing_commercial"
+  ],
+  "expected_cited_docs": ["TN-CAP-001", "TN-LOSS-001", "TN-SEC-001"],
+  "expect_gaps": true
+}

@@ -1,0 +1,15 @@
+{
+  "rfp_id": "RFP-03",
+  "rfp_title": "Titan Industrial Corp — Global SAP S/4HANA Cloud Transformation RFP",
+  "sample_file": "rfp_03_erp_manufacturing.docx",
+  "team_scope": "erp",
+  "max_confidentiality": "INTERNAL",
+  "expected_section_types": [
+    "executive_summary",
+    "delivery_methodology",
+    "team_credentials",
+    "pricing_commercial"
+  ],
+  "expected_cited_docs": ["TN-WIN-003", "TN-CS-003"],
+  "expect_gaps": true
+}

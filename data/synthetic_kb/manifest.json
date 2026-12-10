@@ -1,0 +1,388 @@
+{
+  "company": "TechNova Solutions (Synthetic Demonstration Company)",
+  "notice": "SYNTHETIC DEMONSTRATION DATA ONLY \u2014 Fictionalized company and client names. Never represent as real Accenture documents or actual client engagements.",
+  "approval_tiers": {
+    "PUBLIC": "Approved for external proposal citations without additional clearance.",
+    "INTERNAL": "Accessible to INTERNAL and RESTRICTED users; requires Practice Lead review.",
+    "RESTRICTED": "Accessible ONLY to RESTRICTED users; requires Executive/Legal sign-off."
+  },
+  "documents": [
+    {
+      "document_id": "TN-WIN-001",
+      "title": "Crestline Bank Core Cloud & Zero-Trust Modernization (Won)",
+      "document_type": "past_win",
+      "industry": "financial_services",
+      "technologies": [
+        "AWS",
+        "Azure",
+        "Kubernetes (EKS)",
+        "Terraform",
+        "OpenTelemetry"
+      ],
+      "outcome": "won",
+      "approval_tier": "PUBLIC",
+      "team_scope": "cloud",
+      "allowed_sections": [
+        "executive_summary",
+        "technical_architecture",
+        "security_compliance",
+        "delivery_methodology"
+      ],
+      "source_file": "past_wins/win_01_crestline_bank_cloud.docx"
+    },
+    {
+      "document_id": "TN-WIN-002",
+      "title": "BluePeak Retail Enterprise Lakehouse & GenAI Forecasting (Won)",
+      "document_type": "past_win",
+      "industry": "retail",
+      "technologies": [
+        "Databricks",
+        "Delta Lake",
+        "MLflow",
+        "LangChain",
+        "Python"
+      ],
+      "outcome": "won",
+      "approval_tier": "INTERNAL",
+      "team_scope": "data_ai",
+      "allowed_sections": [
+        "executive_summary",
+        "technical_architecture",
+        "delivery_methodology"
+      ],
+      "source_file": "past_wins/win_02_bluepeak_retail_lakehouse.pdf"
+    },
+    {
+      "document_id": "TN-WIN-003",
+      "title": "IronWorks Manufacturing Global SAP S/4HANA Transformation (Won)",
+      "document_type": "past_win",
+      "industry": "manufacturing",
+      "technologies": [
+        "SAP S/4HANA Cloud",
+        "SAP BTP",
+        "SAP Activate",
+        "ITIL v4"
+      ],
+      "outcome": "won",
+      "approval_tier": "INTERNAL",
+      "team_scope": "erp",
+      "allowed_sections": [
+        "executive_summary",
+        "delivery_methodology",
+        "team_credentials"
+      ],
+      "source_file": "past_wins/win_03_ironworks_sap_erp.docx"
+    },
+    {
+      "document_id": "TN-WIN-004",
+      "title": "GridPulse Utilities 24/7 Managed SOC & OT Security (Won)",
+      "document_type": "past_win",
+      "industry": "energy_utilities",
+      "technologies": [
+        "Microsoft Sentinel",
+        "Okta",
+        "SOAR",
+        "MITRE ATT&CK"
+      ],
+      "outcome": "won",
+      "approval_tier": "INTERNAL",
+      "team_scope": "cybersecurity",
+      "allowed_sections": [
+        "executive_summary",
+        "technical_architecture",
+        "security_compliance",
+        "team_credentials"
+      ],
+      "source_file": "past_wins/win_04_gridpulse_managed_soc.pdf"
+    },
+    {
+      "document_id": "TN-WIN-005",
+      "title": "Veritas Health Network HIPAA Clinical Data Platform (Won)",
+      "document_type": "past_win",
+      "industry": "healthcare",
+      "technologies": [
+        "Snowflake",
+        "dbt",
+        "Python",
+        "HIPAA De-Identification"
+      ],
+      "outcome": "won",
+      "approval_tier": "RESTRICTED",
+      "team_scope": "data_ai",
+      "allowed_sections": [
+        "executive_summary",
+        "technical_architecture",
+        "security_compliance"
+      ],
+      "source_file": "past_wins/win_05_veritas_health_analytics.docx"
+    },
+    {
+      "document_id": "TN-LOSS-001",
+      "title": "MediSys Health Cloud Migration \u2014 Post-Mortem (Lost)",
+      "document_type": "past_loss",
+      "industry": "healthcare",
+      "technologies": [
+        "AWS",
+        "HIPAA",
+        "ISO 27001"
+      ],
+      "outcome": "lost",
+      "approval_tier": "INTERNAL",
+      "team_scope": "cloud",
+      "allowed_sections": [
+        "security_compliance",
+        "pricing_commercial"
+      ],
+      "source_file": "past_losses/loss_01_medisys_cloud_pricing.pdf"
+    },
+    {
+      "document_id": "TN-LOSS-002",
+      "title": "MetroTransit Authority Managed SOC \u2014 Post-Mortem (Lost)",
+      "document_type": "past_loss",
+      "industry": "public_sector",
+      "technologies": [
+        "SIEM",
+        "SOC",
+        "Zero-Trust"
+      ],
+      "outcome": "lost",
+      "approval_tier": "INTERNAL",
+      "team_scope": "cybersecurity",
+      "allowed_sections": [
+        "team_credentials",
+        "technical_architecture"
+      ],
+      "source_file": "past_losses/loss_02_metrotransit_soc_staffing.docx"
+    },
+    {
+      "document_id": "TN-LOSS-003",
+      "title": "Pacific Retail ERP Consolidation \u2014 Post-Mortem (Lost)",
+      "document_type": "past_loss",
+      "industry": "retail",
+      "technologies": [
+        "SAP S/4HANA",
+        "ETL"
+      ],
+      "outcome": "lost",
+      "approval_tier": "RESTRICTED",
+      "team_scope": "erp",
+      "allowed_sections": [
+        "delivery_methodology",
+        "pricing_commercial"
+      ],
+      "source_file": "past_losses/loss_03_pacific_retail_erp.pdf"
+    },
+    {
+      "document_id": "TN-CS-001",
+      "title": "Case Study: Crestline Bank Multi-Region Cloud Migration",
+      "document_type": "case_study",
+      "industry": "financial_services",
+      "technologies": [
+        "AWS",
+        "Azure",
+        "Kubernetes (EKS)",
+        "Terraform"
+      ],
+      "outcome": "won",
+      "approval_tier": "PUBLIC",
+      "team_scope": "cloud",
+      "allowed_sections": [
+        "executive_summary",
+        "technical_architecture",
+        "team_credentials"
+      ],
+      "source_file": "case_studies/cs_01_crestline_bank.pdf"
+    },
+    {
+      "document_id": "TN-CS-002",
+      "title": "Case Study: BluePeak Retail Lakehouse & Demand AI",
+      "document_type": "case_study",
+      "industry": "retail",
+      "technologies": [
+        "Databricks",
+        "Delta Lake",
+        "MLflow",
+        "LangChain"
+      ],
+      "outcome": "won",
+      "approval_tier": "PUBLIC",
+      "team_scope": "data_ai",
+      "allowed_sections": [
+        "executive_summary",
+        "technical_architecture",
+        "team_credentials"
+      ],
+      "source_file": "case_studies/cs_02_bluepeak_retail.docx"
+    },
+    {
+      "document_id": "TN-CS-003",
+      "title": "Case Study: IronWorks Manufacturing SAP S/4HANA",
+      "document_type": "case_study",
+      "industry": "manufacturing",
+      "technologies": [
+        "SAP S/4HANA Cloud",
+        "SAP BTP",
+        "ITIL v4"
+      ],
+      "outcome": "won",
+      "approval_tier": "INTERNAL",
+      "team_scope": "erp",
+      "allowed_sections": [
+        "executive_summary",
+        "delivery_methodology",
+        "team_credentials"
+      ],
+      "source_file": "case_studies/cs_03_ironworks_mfg.pdf"
+    },
+    {
+      "document_id": "TN-CS-004",
+      "title": "Case Study: GridPulse Energy Zero-Trust & 24/7 Managed SOC",
+      "document_type": "case_study",
+      "industry": "energy_utilities",
+      "technologies": [
+        "Microsoft Sentinel",
+        "Okta",
+        "SOAR",
+        "Zero-Trust"
+      ],
+      "outcome": "won",
+      "approval_tier": "INTERNAL",
+      "team_scope": "cybersecurity",
+      "allowed_sections": [
+        "executive_summary",
+        "security_compliance",
+        "team_credentials"
+      ],
+      "source_file": "case_studies/cs_04_gridpulse_energy.docx"
+    },
+    {
+      "document_id": "TN-CS-005",
+      "title": "Case Study: Veritas Health HIPAA Clinical Lakehouse",
+      "document_type": "case_study",
+      "industry": "healthcare",
+      "technologies": [
+        "Snowflake",
+        "dbt",
+        "HIPAA",
+        "NLP"
+      ],
+      "outcome": "won",
+      "approval_tier": "INTERNAL",
+      "team_scope": "data_ai",
+      "allowed_sections": [
+        "executive_summary",
+        "technical_architecture",
+        "security_compliance",
+        "team_credentials"
+      ],
+      "source_file": "case_studies/cs_05_veritas_health.pdf"
+    },
+    {
+      "document_id": "TN-CAP-001",
+      "title": "TechNova Solutions \u2014 Cloud Engineering & SRE Capabilities",
+      "document_type": "capability",
+      "industry": "cross_industry",
+      "technologies": [
+        "AWS",
+        "Azure",
+        "GCP",
+        "Terraform",
+        "Kubernetes",
+        "OpenTelemetry"
+      ],
+      "outcome": "na",
+      "approval_tier": "PUBLIC",
+      "team_scope": "cloud",
+      "allowed_sections": [
+        "executive_summary",
+        "technical_architecture",
+        "delivery_methodology"
+      ],
+      "source_file": "capabilities/cap_01_cloud_engineering.docx"
+    },
+    {
+      "document_id": "TN-CAP-002",
+      "title": "TechNova Solutions \u2014 Data, Analytics & Responsible GenAI Capabilities",
+      "document_type": "capability",
+      "industry": "cross_industry",
+      "technologies": [
+        "Databricks",
+        "Snowflake",
+        "LangChain",
+        "LangGraph",
+        "ChromaDB",
+        "MLflow"
+      ],
+      "outcome": "na",
+      "approval_tier": "PUBLIC",
+      "team_scope": "data_ai",
+      "allowed_sections": [
+        "executive_summary",
+        "technical_architecture",
+        "delivery_methodology"
+      ],
+      "source_file": "capabilities/cap_02_data_ai_platforms.pdf"
+    },
+    {
+      "document_id": "TN-CAP-003",
+      "title": "TechNova Solutions \u2014 ERP Delivery & Restricted Commercial Policy",
+      "document_type": "capability",
+      "industry": "cross_industry",
+      "technologies": [
+        "SAP S/4HANA Cloud",
+        "SAP BTP",
+        "Oracle Fusion",
+        "ITIL v4"
+      ],
+      "outcome": "na",
+      "approval_tier": "RESTRICTED",
+      "team_scope": "all",
+      "allowed_sections": [
+        "delivery_methodology",
+        "pricing_commercial",
+        "team_credentials"
+      ],
+      "source_file": "capabilities/cap_03_erp_and_commercial_policy.docx"
+    },
+    {
+      "document_id": "TN-SEC-001",
+      "title": "TechNova Solutions \u2014 ISO 27001 & SOC 2 Type II Compliance Baseline",
+      "document_type": "security_compliance",
+      "industry": "cross_industry",
+      "technologies": [
+        "ISO 27001:2022",
+        "SOC 2 Type II",
+        "CMEK",
+        "OPA"
+      ],
+      "outcome": "na",
+      "approval_tier": "PUBLIC",
+      "team_scope": "all",
+      "allowed_sections": [
+        "security_compliance",
+        "technical_architecture"
+      ],
+      "source_file": "security_compliance/sec_01_iso27001_soc2_controls.pdf"
+    },
+    {
+      "document_id": "TN-SEC-002",
+      "title": "TechNova Solutions \u2014 Zero-Trust & Restricted Security Exceptions",
+      "document_type": "security_compliance",
+      "industry": "cross_industry",
+      "technologies": [
+        "Zero-Trust",
+        "Okta",
+        "Microsoft Sentinel",
+        "HIPAA"
+      ],
+      "outcome": "na",
+      "approval_tier": "RESTRICTED",
+      "team_scope": "cybersecurity",
+      "allowed_sections": [
+        "security_compliance",
+        "team_credentials"
+      ],
+      "source_file": "security_compliance/sec_02_zero_trust_and_restricted_exceptions.docx"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "rfp_id": "RFP-04",
+  "rfp_title": "MetroGrid Energy — 24/7 Managed SOC & Zero-Trust RFP",
+  "sample_file": "rfp_04_cyber_soc.pdf",
+  "team_scope": "cybersecurity",
+  "max_confidentiality": "INTERNAL",
+  "expected_section_types": [
+    "executive_summary",
+    "technical_architecture",
+    "security_compliance",
+    "team_credentials"
+  ],
+  "expected_cited_docs": ["TN-WIN-004", "TN-CS-004", "TN-SEC-001"],
+  "expect_gaps": false
+}

@@ -1,0 +1,137 @@
+{
+  "notice": "SYNTHETIC DEMONSTRATION DATA ONLY — Fictionalized Accenture-inspired demo records for educational/evaluation use.",
+  "documents": [
+    {
+      "doc_id": "DOC-WIN-001",
+      "relative_path": "past_wins/win_cloud_finserv.md",
+      "doc_type": "past_win",
+      "title": "Northstar Bank Core Cloud & Zero-Trust Modernization (Won)",
+      "industry": "financial_services",
+      "team_scope": "cloud",
+      "confidentiality_level": "internal",
+      "outcome": "won",
+      "approval_tier": "tier_1_standard"
+    },
+    {
+      "doc_id": "DOC-WIN-002",
+      "relative_path": "past_wins/win_data_ai_retail.md",
+      "doc_type": "past_win",
+      "title": "OmniMart Enterprise Lakehouse & GenAI Demand Forecasting (Won)",
+      "industry": "retail",
+      "team_scope": "data_ai",
+      "confidentiality_level": "internal",
+      "outcome": "won",
+      "approval_tier": "tier_1_standard"
+    },
+    {
+      "doc_id": "DOC-WIN-003",
+      "relative_path": "past_wins/win_erp_manufacturing.md",
+      "doc_type": "past_win",
+      "title": "ApexForge Global SAP S/4HANA Cloud Transformation (Won)",
+      "industry": "manufacturing",
+      "team_scope": "erp",
+      "confidentiality_level": "confidential",
+      "outcome": "won",
+      "approval_tier": "tier_2_lead"
+    },
+    {
+      "doc_id": "DOC-LOSS-001",
+      "relative_path": "past_losses/loss_healthcare_pricing.md",
+      "doc_type": "past_loss",
+      "title": "CarePlus Health Cloud Migration — Post-Mortem (Lost)",
+      "industry": "healthcare",
+      "team_scope": "cloud",
+      "confidentiality_level": "internal",
+      "outcome": "lost",
+      "approval_tier": "tier_2_lead"
+    },
+    {
+      "doc_id": "DOC-LOSS-002",
+      "relative_path": "past_losses/loss_cyber_staffing.md",
+      "doc_type": "past_loss",
+      "title": "CivicGrid Managed SOC Modernization — Post-Mortem (Lost)",
+      "industry": "public_sector",
+      "team_scope": "cybersecurity",
+      "confidentiality_level": "confidential",
+      "outcome": "lost",
+      "approval_tier": "tier_2_lead"
+    },
+    {
+      "doc_id": "DOC-CS-001",
+      "relative_path": "case_studies/cs_cloud_finserv.md",
+      "doc_type": "case_study",
+      "title": "Case Study: Northstar Bank Multi-Region Cloud Migration",
+      "industry": "financial_services",
+      "team_scope": "cloud",
+      "confidentiality_level": "public",
+      "outcome": "won",
+      "approval_tier": "tier_1_standard"
+    },
+    {
+      "doc_id": "DOC-CS-002",
+      "relative_path": "case_studies/cs_data_ai_healthcare.md",
+      "doc_type": "case_study",
+      "title": "Case Study: MediCore Health Clinical Data Lakehouse & NLP",
+      "industry": "healthcare",
+      "team_scope": "data_ai",
+      "confidentiality_level": "internal",
+      "outcome": "won",
+      "approval_tier": "tier_1_standard"
+    },
+    {
+      "doc_id": "DOC-CS-003",
+      "relative_path": "case_studies/cs_cyber_zero_trust.md",
+      "doc_type": "case_study",
+      "title": "Case Study: Meridian Energy Zero-Trust & 24/7 Managed SOC",
+      "industry": "cross_industry",
+      "team_scope": "cybersecurity",
+      "confidentiality_level": "internal",
+      "outcome": "won",
+      "approval_tier": "tier_2_lead"
+    },
+    {
+      "doc_id": "DOC-CAP-001",
+      "relative_path": "capabilities/cap_cloud_security.md",
+      "doc_type": "capability",
+      "title": "Cloud Engineering & Cyber Security Verified Capabilities",
+      "industry": "cross_industry",
+      "team_scope": "cloud",
+      "confidentiality_level": "public",
+      "outcome": "na",
+      "approval_tier": "tier_1_standard"
+    },
+    {
+      "doc_id": "DOC-CAP-002",
+      "relative_path": "capabilities/cap_data_ai.md",
+      "doc_type": "capability",
+      "title": "Data, Analytics & Responsible GenAI Verified Capabilities",
+      "industry": "cross_industry",
+      "team_scope": "data_ai",
+      "confidentiality_level": "public",
+      "outcome": "na",
+      "approval_tier": "tier_1_standard"
+    },
+    {
+      "doc_id": "DOC-CAP-003",
+      "relative_path": "capabilities/cap_erp_delivery.md",
+      "doc_type": "capability",
+      "title": "Enterprise ERP & Agile Delivery Methodology Capabilities",
+      "industry": "cross_industry",
+      "team_scope": "erp",
+      "confidentiality_level": "internal",
+      "outcome": "na",
+      "approval_tier": "tier_1_standard"
+    },
+    {
+      "doc_id": "DOC-CAP-004",
+      "relative_path": "capabilities/cap_restricted_pricing.md",
+      "doc_type": "capability",
+      "title": "Executive Margin & Restricted Enterprise Rate Card",
+      "industry": "cross_industry",
+      "team_scope": "all",
+      "confidentiality_level": "restricted",
+      "outcome": "na",
+      "approval_tier": "tier_3_executive"
+    }
+  ]
+}

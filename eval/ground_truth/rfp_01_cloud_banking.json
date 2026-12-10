@@ -1,0 +1,15 @@
+{
+  "rfp_id": "RFP-01",
+  "rfp_title": "Horizon Trust Bank — Core Cloud & Zero-Trust Modernization RFP",
+  "sample_file": "rfp_01_cloud_banking.docx",
+  "team_scope": "cloud",
+  "max_confidentiality": "INTERNAL",
+  "expected_section_types": [
+    "executive_summary",
+    "technical_architecture",
+    "security_compliance",
+    "delivery_methodology"
+  ],
+  "expected_cited_docs": ["TN-WIN-001", "TN-CS-001", "TN-CAP-001", "TN-SEC-001"],
+  "expect_gaps": false
+}
